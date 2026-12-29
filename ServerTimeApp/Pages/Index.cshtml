@@ -1,0 +1,11 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Server Time";
+}
+
+<div class="text-center">
+    <h2>Welcome to my Server Time Application</h2>
+    <p>The current server date and time is:</p>
+    <p>@DateTime.Now.ToString("dd/MM/yyyy HH:mm:ss")</p>
+</div>
